@@ -191,6 +191,8 @@ body.is-leaving { opacity: 0; }
 /* per-letter hover */
 .split .ltr {
   display: inline-block;
+  padding: 0.22em 0.12em;
+  margin: -0.22em -0.12em;
   transition: transform 0.4s var(--ease);
   pointer-events: auto;
 }
