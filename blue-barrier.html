@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blue Barrier Band — Hailey Looney</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-case">
+
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="nav__mark" href="index.html" data-magnetic>h.l<span class="nav__mark-star">✶</span></a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="index.html" class="nav__link" data-magnetic>Home</a>
+      <a href="projects.html" class="nav__link is-active" data-magnetic>Projects</a>
+      <a href="about.html" class="nav__link" data-magnetic>About</a>
+    </nav>
+  </header>
+
+  <main class="page case">
+    <section class="page-head">
+      <p class="page-head__kicker reveal" data-delay="0">case study · fall 2025</p>
+      <h1 class="page-head__title reveal" data-delay="1">blue barrier band</h1>
+      <p class="page-head__sub reveal" data-delay="2">A bracelet that calls for help when you are alone and your phone is out of reach.</p>
+    </section>
+
+    <figure class="fig reveal" data-delay="3">
+      <img src="images/blue-barrier/receiver-box.jpg" alt="The Blue Barrier receiver box with a solar panel on top">
+      <figcaption>Figure 1. The finished receiver box and band, winners of Best in Class and Best for Students at the CU Engineering Expo.</figcaption>
+    </figure>
+
+    <p class="case__lede">
+      The Blue Barrier Band is a wearable safety system my six-person team designed and built
+      in seven weeks for Engineering Projects at CU Boulder in Fall 2025. We set out to help
+      students who feel unsafe walking back to their dorms at night, a concern 85.7% of the
+      students we surveyed shared. The system pairs two bands with a receiver box, so a student
+      can call for help by holding the bands together for three seconds, no phone required.
+    </p>
+    <p class="case__lede">
+      We prototyped the housing at the ITLL, built and tested the full electronics chain
+      ourselves, and presented it at the Engineering Expo in December, where we won
+      Best in Class and Best for Students.
+    </p>
+
+    <h2>The problem</h2>
+    <p>
+      Walking across campus alone at night is something almost every college student knows the
+      feeling of. In the worst cases, there is no one around you and your phone is put away,
+      dead, or missing. If something happens, you have no way to contact anyone.
+    </p>
+    <p>
+      We chose assault prevention because campus safety tools today mostly live inside your
+      phone. Blue Light systems are being replaced by apps, and an app cannot help you if you
+      cannot reach your phone. Safety on campus also matters to everyone, including families.
+      To confirm that other students felt the same way, we built a survey and asked people
+      around campus. 85.7% of 50 surveyed students reported some degree of concern about their
+      safety when returning to their dorm at night.
+    </p>
+    <p>
+      Our requirement statement kept us focused the whole time. CU Boulder students need a way
+      to stay safe around campus with a design that is portable, wireless, easy to use, subtle,
+      and cheap.
+    </p>
+
+    <h2>The process</h2>
+
+    <h3>brainstorming three ideas</h3>
+    <figure class="fig fig--grid3">
+      <img src="images/blue-barrier/sketch-1.jpg" alt="Whiteboard sketch of design one, an armband with sensors">
+      <img src="images/blue-barrier/sketch-2.jpg" alt="Whiteboard sketch of design two, a box-based alarm system">
+      <img src="images/blue-barrier/sketch-3.jpg" alt="Whiteboard sketch of design three, a wearable band with receiver boxes">
+      <figcaption>Figure 2. Our three early concepts, sketched in our GEEN 1400 engineering course.</figcaption>
+    </figure>
+    <p>
+      We sketched three concepts before building anything. The first was an armband with a
+      pulse sensor and pressure gauges that would detect signs of stress. We dropped it because
+      too many innocent things could trigger those sensors, so reliability was weak. The second
+      was a box-based alarm system spread across campus. We dropped that one too, because if
+      you cannot reach a box, the product fails. Our third idea combined both. A wearable band
+      paired with receiver boxes around campus. That became the Blue Barrier Band.
+    </p>
+
+    <h3>designing the band and box</h3>
+    <figure class="fig fig--grid2 fig--pages">
+      <img src="images/blue-barrier/notes-band.jpg" alt="Notebook drawings of the Blue Barrier band and its internal parts">
+      <img src="images/blue-barrier/notes-box.jpg" alt="Notebook drawings of the receiver box and checkout system">
+      <figcaption>Figure 3. Early concept notes highlighting how Blue Barrier was planned to be designed and function.</figcaption>
+    </figure>
+    <p>
+      The final design uses two bands. One holds a magnet. The other holds a reed switch, an
+      ESP-32 microcontroller, a GPS module, and a SIM module. When you press the two bands
+      together and hold them for three seconds, the band sends your location to a receiver,
+      which relays the alert toward law enforcement. My teammate designed the activation around
+      that three-second hold on the reed switch, because a panic device that goes off by
+      accident is worse than useless. Quick bumps and taps do nothing. Only a deliberate hold
+      sends the signal.
+    </p>
+    <p>
+      The box was designed like campus B-Cycles. Students would check a band out with their
+      Buff OneCard and return it when done. The boxes would also charge the bands with a solar
+      panel on top.
+    </p>
+
+    <h3>building it</h3>
+    <figure class="fig fig--grid3 fig--square">
+      <img src="images/blue-barrier/build-receiver.jpg" alt="The receiver circuit mounted inside the wooden box">
+      <img src="images/blue-barrier/build-electronics.jpg" alt="The band's electronics laid out inside the printed housing">
+      <img src="images/blue-barrier/band-wrist.jpg" alt="The printed Blue Barrier band worn on a wrist" style="object-position: 50% 10%;">
+      <figcaption>Figure 4. The electrical components and finished housing that took seven weeks to complete.</figcaption>
+    </figure>
+    <p>
+      I 3D modeled every part of the system, including the bracelet housing, the bands, and the
+      fittings inside. We printed my models in PLA and TPU on the 3D printers at the ITLL.
+      Printing was fast and cheap, so I could tweak the models and reprint until the comfort
+      problems were gone. Once the parts were right, we split the housing into two halves,
+      placed the electronics inside, and heat-welded it closed. We even cut the battery port
+      with a heat gun.
+    </p>
+    <p>
+      The receiver box is wood, which was cheap, easy to work with, and did not block our
+      signals the way metal would have. We sawed, sanded, drilled, and screwed it together,
+      then added the solar panel, the scanner placeholder, and a raised platform for the
+      receiver circuit. Before Expo we spray-painted everything for a clean finish.
+    </p>
+
+    <h3>testing</h3>
+    <p>
+      We tested the full chain piece by piece. First the two ESP-32s just sent each other a
+      hello message. Then we added GPS coordinates and the reed switch. We ran 15 to 30 GPS
+      trials in different locations and orientations and checked every coordinate against where
+      we actually stood. We ran 30 to 40 trials on the three-second hold, including ten quick
+      taps, ten one-second holds, and ten two-second holds. None of them sent a false signal.
+    </p>
+    <p>
+      Then we timed the real thing. The message with live coordinates reached a phone in 12 to
+      32 seconds, averaging about 19.6 seconds. We also measured battery life at fifteen hours
+      for the bracelet and ten for the receiver, and tested range at roughly 30 meters across
+      the engineering center. The testing was honest with us. The SIM module only connected to
+      the network 4 out of 10 times on power-up, which told us exactly what a future version
+      needs.
+    </p>
+
+    <h2>The result</h2>
+    <figure class="fig">
+      <img src="images/blue-barrier/team-expo.jpg" alt="The six-person team at the CU Engineering Expo holding an award certificate">
+      <figcaption>Figure 5. Presenting at the CU Engineering Project Expo in December 2025, where we won Best in Class and Best for Students.</figcaption>
+    </figure>
+    <p>
+      We presented the Blue Barrier Band at the CU Engineering Project Expo in December 2025.
+      The full chain worked. Hold the bands for three seconds and a receiver gets your
+      location. We won Best in Class and Best for Students.
+    </p>
+
+    <h2>Going forward</h2>
+    <p>
+      The band works, but it is bigger than I want it to be. Compared to a watch it is bulky,
+      and subtle was one of our requirements. With smaller components and no breakout boards,
+      we calculated the housing could shrink by about a quarter. I would also push for a
+      stronger GPS antenna and a more reliable SIM module, because a safety signal has to be
+      sent every single time, not 7 out of 10 times. My favorite future idea is multiple
+      activation modes, like a double tap for medical help and a long hold for danger.
+    </p>
+    <p>
+      The thing I am proudest of is that we designed for trust, not just emergencies. The
+      three-second hold, the subtle housing, and the checkout system all exist so students
+      would actually wear this thing daily. My advice for anyone building a safety product is
+      to take false alarms as seriously as real ones, because users stop trusting a device
+      that cries wolf. Thank you to my five teammates, to Professor Sharpe, and to the ITLL
+      facility.
+    </p>
+
+    <nav class="case-nav" aria-label="Case study">
+      <a href="projects.html" data-magnetic>← all projects</a>
+      <a href="beat-kitchen.html" data-magnetic>next, beat kitchen →</a>
+    </nav>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 hailey looney</p>
+    <p><em>made with care ✶</em></p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

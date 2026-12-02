@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Hailey Looney</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-about">
+
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="nav__mark" href="index.html" data-magnetic>h.l<span class="nav__mark-star">✶</span></a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="index.html" class="nav__link" data-magnetic>Home</a>
+      <a href="projects.html" class="nav__link" data-magnetic>Projects</a>
+      <a href="about.html" class="nav__link is-active" data-magnetic>About</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <section class="page-head">
+      <h1 class="page-head__title reveal" data-delay="1">about me</h1>
+    </section>
+
+    <section class="about">
+      <div class="about__portrait reveal" data-delay="2">
+        <div class="about__frame">
+          <img src="images/portrait.jpg" alt="Hailey Looney" draggable="false">
+        </div>
+      </div>
+
+      <div class="about__body">
+        <p class="about__lede reveal" data-delay="3">
+          I've been building things since before I knew it was a job. At eight I was
+          engineering machines that actually worked. In high school I was the one redesigning
+          every flyer, poster, and project slide because the default version wasn't good
+          enough. The instinct has always been the same. Make it work, then make it something
+          people <em>want</em> to use.
+        </p>
+        <p class="about__para reveal" data-delay="4">
+          I'm Hailey Looney, a product design student in CU Boulder's ATLAS program. I'm
+          earning a B.S. in Creative Technology and Design with a minor in Engineering
+          Entrepreneurship, and I'm graduating a year early in May 2028.
+        </p>
+        <p class="about__para reveal" data-delay="4">
+          My work so far spans screens and hardware. I designed the game graphics for Beat
+          Kitchen, a toy stove turned MIDI instrument that drew a crowd at the ATLAS Expo. I
+          3D modeled the housings for Blue Barrier Band, a wearable campus safety system that
+          won Best in Class and Best for Students at the CU Engineering Project Expo. I hold
+          the Bright Futures and Horace M. Hale scholarships, and I currently work as a UI/UX
+          design intern on a global non-profit campaign.
+        </p>
+        <p class="about__para reveal" data-delay="4">
+          My favorite part of any project comes after it ships. Watching someone use what I
+          made, without needing an explanation, is the moment I design for. I want to spend my
+          career building products that earn it, alongside people who care about getting the
+          details right as much as I do.
+        </p>
+      </div>
+    </section>
+
+    <section class="contact reveal" data-delay="0">
+      <svg class="stamp stamp--contact" viewBox="0 0 120 120" aria-hidden="true">
+        <defs><path id="contactCircle" d="M 60,60 m -44,0 a 44,44 0 1,1 88,0 a 44,44 0 1,1 -88,0"/></defs>
+        <circle cx="60" cy="60" r="58" class="stamp__ring"/>
+        <circle cx="60" cy="60" r="30" class="stamp__ring stamp__ring--inner"/>
+        <text class="stamp__text"><textPath href="#contactCircle" textLength="276" lengthAdjust="spacing">EST. 2026 · BOULDER CO · PORTFOLIO ·&#160;</textPath></text>
+        <text x="60" y="66" text-anchor="middle" class="stamp__center">✶</text>
+      </svg>
+      <p class="page-head__kicker">contact me</p>
+      <h2 class="contact__title">let's make<br>something <em>together</em></h2>
+      <div class="contact__actions">
+        <a class="btn" href="mailto:hailey.loon@icloud.com" data-magnetic>email me <span class="btn__arrow">→</span></a>
+        <a class="btn btn--ghost" href="https://www.linkedin.com/in/hailey-looney-67031139b" target="_blank" rel="noopener" data-magnetic>linkedin ↗</a>
+      </div>
+      <p class="contact__note">hailey.loon@icloud.com · based in Boulder, Colorado ✶</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 hailey looney</p>
+    <p><em>made with care ✶</em></p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

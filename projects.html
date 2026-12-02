@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects — Hailey Looney</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-projects">
+
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="nav__mark" href="index.html" data-magnetic>h.l<span class="nav__mark-star">✶</span></a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="index.html" class="nav__link" data-magnetic>Home</a>
+      <a href="projects.html" class="nav__link is-active" data-magnetic>Projects</a>
+      <a href="about.html" class="nav__link" data-magnetic>About</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <section class="page-head">
+      <p class="page-head__kicker reveal" data-delay="0">selected work — 2026</p>
+      <h1 class="page-head__title reveal" data-delay="1">projects</h1>
+    </section>
+
+    <section class="work">
+
+      <a class="work-row reveal" data-delay="3" href="blue-barrier.html" data-preview="one">
+        <span class="work-row__index">01</span>
+        <span class="work-row__body">
+          <span class="work-row__title">Blue Barrier Band</span>
+          <span class="work-row__meta">wearable safety system — cu boulder · 2025</span>
+        </span>
+        <span class="work-row__arrow" aria-hidden="true">→</span>
+      </a>
+
+      <a class="work-row reveal" data-delay="4" href="beat-kitchen.html" data-preview="two">
+        <span class="work-row__index">02</span>
+        <span class="work-row__body">
+          <span class="work-row__title">Beat Kitchen</span>
+          <span class="work-row__meta">interactive midi instrument — atlas expo · 2026</span>
+        </span>
+        <span class="work-row__arrow" aria-hidden="true">→</span>
+      </a>
+
+    </section>
+
+  </main>
+
+  <!-- floating hover preview card -->
+  <div class="preview" id="preview" aria-hidden="true">
+    <div class="preview__inner" data-preview-card="one">
+      <img src="images/blue-barrier/receiver-box.jpg" alt="">
+    </div>
+    <div class="preview__inner" data-preview-card="two">
+      <img src="images/beat-kitchen/hero-expo.jpg" alt="">
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>© 2026 hailey looney</p>
+    <p><em>made with care ✶</em></p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beat Kitchen — Hailey Looney</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-case">
+
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="nav__mark" href="index.html" data-magnetic>h.l<span class="nav__mark-star">✶</span></a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="index.html" class="nav__link" data-magnetic>Home</a>
+      <a href="projects.html" class="nav__link is-active" data-magnetic>Projects</a>
+      <a href="about.html" class="nav__link" data-magnetic>About</a>
+    </nav>
+  </header>
+
+  <main class="page case">
+    <section class="page-head">
+      <p class="page-head__kicker reveal" data-delay="0">case study · spring 2026</p>
+      <h1 class="page-head__title reveal" data-delay="1">beat kitchen</h1>
+      <p class="page-head__sub reveal" data-delay="2">A kids' play stove turned into a musical instrument.</p>
+    </section>
+
+    <figure class="fig reveal" data-delay="3">
+      <img src="images/beat-kitchen/hero-expo.jpg" alt="The finished Beat Kitchen play stove with metal pots and pans, a gong, and a recipe card at the ATLAS Expo">
+      <figcaption>Figure 1. Explorations in physical computing and playful interactions.</figcaption>
+    </figure>
+
+    <p class="case__lede">
+      Beat Kitchen is an interactive MIDI instrument my three-person team built for the ATLAS
+      Expo in Spring 2026. We turned a children's play stove into a working music controller,
+      where metal pots and pans act as touch-sensitive keys and a custom game challenges
+      players to "cook" songs from musical ingredients.
+    </p>
+    <p class="case__lede">
+      We built the hardware around capacitive touch and an Arduino Leonardo, wrote the game in
+      Processing, and watched everyone from little kids to adults play it at the Expo. One
+      visitor even sat down and played it like a piano.
+    </p>
+
+    <h2>The problem</h2>
+    <figure class="fig fig--grid2 fig--even">
+      <img src="images/beat-kitchen/concept-1.jpg" alt="Metal pans being tested on the kitchen counter">
+      <img src="images/beat-kitchen/concept-2.jpg" alt="An early Beat Kitchen concept sketch">
+      <figcaption>Figure 2. Bridging initial concept sketches with physical testing.</figcaption>
+    </figure>
+    <p>
+      Digital music tools usually live behind a screen, and screens are not very inviting to a
+      four year old. We wanted to make music making physical again, something you could bang on
+      with your hands and understand instantly. The assignment for our ATLAS course was to
+      build an interactive project for the Expo, where real visitors of all ages would walk up
+      and use it with no instructions.
+    </p>
+    <p>
+      We started by brainstorming around one idea, making ordinary objects conductive. We
+      sketched three concepts. A geometric piano made from conductive metal sheets, a wall of
+      interactive musical notes, and an interactive play kitchen. We chose the kitchen because
+      it told a story. Everyone already knows how to play with pots and pans, so the learning
+      curve was zero and the charm was built in.
+    </p>
+
+    <h2>The process</h2>
+
+    <h3>making the cookware conductive</h3>
+    <p>
+      Our first experiments used copper leaf as a conductive coating on plastic cookware. It
+      worked, but it was fragile and the signal was inconsistent. We switched to solid metal
+      pots and pans, which were far more durable and gave us clean, reliable touch readings.
+      That trade taught us an early lesson. The simplest material choice usually survives an
+      Expo crowd best.
+    </p>
+
+    <h3>building the game</h3>
+    <p>
+      The interaction runs through a "recipe" game we coded in Processing. The screen asks for
+      ingredients, which are really sequences of notes, and the player performs them on the
+      cookware to complete a song. We built two levels of increasing difficulty plus a Free
+      Play mode. That split mattered. Casual visitors could just enjoy hitting pots, while
+      anyone who wanted a challenge could chase the full recipes. The sound library mixes
+      piano, percussion, and synthesizers so the kitchen never plays the same way twice.
+    </p>
+
+    <h3>technical pivots</h3>
+    <figure class="fig">
+      <img src="images/beat-kitchen/wiring.jpg" alt="Wiring diagram connecting the capacitive touch sensor shield to the Arduino Leonardo">
+      <figcaption>Figure 3. Solving for latency and tactile responsiveness.</figcaption>
+    </figure>
+    <p>
+      Not everything made the final build. We originally planned LEDs under the burners to
+      guide players, but the Arduino's pin limits and the extra complexity of an LCD would have
+      pulled focus from the tactile simplicity we wanted. The bigger problem was getting the
+      Arduino to talk to real music software. We solved it by upgrading to an Arduino Leonardo,
+      whose native USB support lets us translate touches straight into MIDI data with the low
+      latency a real instrument needs.
+    </p>
+
+    <h3>the final build</h3>
+    <p>
+      For the final version, we threaded the capacitive wiring through the kitchen counter so
+      no cables showed, and repurposed the oven to house the circuitry. A dual monitor setup
+      shows the game on one screen and live MIDI feedback on the other. I designed the graphics
+      for the game screen and helped with the physical build; assembling the kitchen, mounting
+      the cookware, and hiding the wiring so the final piece looked like a toy instead of a
+      circuit board.
+    </p>
+
+    <figure class="fig fig--grid2 fig--square">
+      <img src="images/beat-kitchen/detail-1.jpg" alt="The gold Beat Kitchen gong mounted above the stovetop">
+      <img src="images/beat-kitchen/detail-2.jpg" alt="The full play stove with its metal cookware arranged on the burners">
+      <img src="images/beat-kitchen/detail-3.jpg" alt="The game screen showing the Beat Kitchen title">
+      <img src="images/beat-kitchen/detail-4.jpg" alt="A top view of the cookware and utensils on the finished stove">
+      <figcaption>Figure 4. The intersection of physical form, software state, and dynamic feedback.</figcaption>
+    </figure>
+
+    <h2>The result</h2>
+    <p>
+      We showed Beat Kitchen at the ATLAS Expo in Spring 2026. Kids banged out rhythms, adults
+      chased the recipes, and one visitor sat down and played our pots like a piano. Watching
+      people of every age make music on a toy stove was the whole point, and it worked.
+    </p>
+
+    <h2>Going forward</h2>
+    <p>
+      If I kept building this, the LEDs under the burners would come back first, because
+      guiding new players with light instead of text fits the no-instructions spirit of the
+      project. I would also add more recipes and a two-player mode, since the best moments at
+      the Expo were people playing together.
+    </p>
+    <p>
+      The thing I am proudest of is that nobody ever asked us how to use it. They just started
+      cooking. My advice for anyone building an interactive installation is to pick an object
+      people already know how to play with, because then your interface explains itself. Thank
+      you to my two teammates and the ATLAS Institute.
+    </p>
+
+    <nav class="case-nav" aria-label="Case study">
+      <a href="projects.html" data-magnetic>← all projects</a>
+      <a href="blue-barrier.html" data-magnetic>next, blue barrier band →</a>
+    </nav>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 hailey looney</p>
+    <p><em>made with care ✶</em></p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

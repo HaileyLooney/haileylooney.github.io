@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hailey Looney — Portfolio</title>
+  <meta name="description" content="Portfolio of Hailey Looney.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-home">
+
+  <!-- grain overlay -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- custom cursor -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="nav__mark" href="index.html" data-magnetic>h.l<span class="nav__mark-star">✶</span></a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="index.html" class="nav__link is-active" data-magnetic>Home</a>
+      <a href="projects.html" class="nav__link" data-magnetic>Projects</a>
+      <a href="about.html" class="nav__link" data-magnetic>About</a>
+    </nav>
+  </header>
+
+  <main class="desk" id="desk">
+
+    <!-- hero typography -->
+    <section class="hero">
+      <p class="hero__kicker reveal" data-delay="0">Portfolio — N°01 · Boulder, CO</p>
+      <h1 class="hero__title">
+        <span class="hero__line reveal" data-delay="1"><span class="split" data-split>hailey</span></span>
+        <span class="hero__line hero__line--italic reveal" data-delay="2"><span class="split" data-split>looney</span></span>
+      </h1>
+      <p class="hero__tag reveal" data-delay="3">
+        UX/UI designer at Evoke, a global non-profit.
+      </p>
+      <div class="hero__cta reveal" data-delay="4">
+        <a class="btn" href="projects.html" data-magnetic>see the work <span class="btn__arrow">→</span></a>
+        <button class="btn btn--ghost" id="reset-desk" data-magnetic>tidy up ⟲</button>
+      </div>
+    </section>
+
+    <!-- draggable paper scraps -->
+    <div class="scrap scrap--note" data-drag data-depth="1.6" data-home style="--x: 6vw; --y: 16vh; --r: -7deg;">
+      <span class="scrap__tape" aria-hidden="true"></span>
+      <p class="scrap__label">status</p>
+      <p class="scrap__text">open to<br>work <span class="scrap__star">✶</span></p>
+      <div class="scrap__hint" aria-hidden="true">
+        <svg class="scrap__arrow" viewBox="0 0 60 52">
+          <path d="M34 48 C 27 34, 25 22, 29 8" fill="none"/>
+          <path d="M21 15 L 29 8 L 36 17" fill="none"/>
+        </svg>
+        <p class="scrap__hand">drag me around !</p>
+      </div>
+    </div>
+
+    <div class="scrap scrap--photo" data-drag data-depth="1.2" data-home style="--x: 76vw; --y: 14vh; --r: 5deg;">
+      <div class="scrap__img">
+        <img src="images/portrait.jpg" alt="Hailey Looney" draggable="false">
+      </div>
+    </div>
+
+    <div class="scrap scrap--stamp" data-drag data-depth="2" data-home style="--x: 82vw; --y: 62vh; --r: 0deg;">
+      <svg class="stamp" viewBox="0 0 120 120" aria-hidden="true">
+        <defs><path id="circlePath" d="M 60,60 m -44,0 a 44,44 0 1,1 88,0 a 44,44 0 1,1 -88,0"/></defs>
+        <circle cx="60" cy="60" r="58" class="stamp__ring"/>
+        <circle cx="60" cy="60" r="30" class="stamp__ring stamp__ring--inner"/>
+        <text class="stamp__text"><textPath href="#circlePath" textLength="276" lengthAdjust="spacing">EST. 2026 · BOULDER CO · PORTFOLIO ·&#160;</textPath></text>
+        <text x="60" y="66" text-anchor="middle" class="stamp__center">✶</text>
+      </svg>
+    </div>
+
+    <div class="scrap scrap--ticket" data-drag data-depth="1.4" data-home style="--x: 10vw; --y: 74vh; --r: -3deg;">
+      <p class="scrap__label">admit one</p>
+      <p class="scrap__text scrap__text--sm">to design experiences<br>that feel <em>human</em></p>
+      <span class="scrap__perf" aria-hidden="true"></span>
+    </div>
+
+  </main>
+
+  <!-- marquee -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>empathy ✶ user research ✶ curiosity ✶ connection ✶ wireframes ✶ prototypes ✶ accessibility ✶ usability ✶ iteration ✶ visual design ✶ storytelling ✶ listening ✶ empathy ✶ user research ✶ curiosity ✶ connection ✶ wireframes ✶ prototypes ✶ accessibility ✶ usability ✶ iteration ✶ visual design ✶ storytelling ✶ listening ✶ empathy ✶ user research ✶ curiosity ✶ connection ✶ wireframes ✶ prototypes ✶ accessibility ✶ usability ✶ iteration ✶ visual design ✶ storytelling ✶ listening ✶&nbsp;</span><span>empathy ✶ user research ✶ curiosity ✶ connection ✶ wireframes ✶ prototypes ✶ accessibility ✶ usability ✶ iteration ✶ visual design ✶ storytelling ✶ listening ✶ empathy ✶ user research ✶ curiosity ✶ connection ✶ wireframes ✶ prototypes ✶ accessibility ✶ usability ✶ iteration ✶ visual design ✶ storytelling ✶ listening ✶ empathy ✶ user research ✶ curiosity ✶ connection ✶ wireframes ✶ prototypes ✶ accessibility ✶ usability ✶ iteration ✶ visual design ✶ storytelling ✶ listening ✶&nbsp;</span>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/desk.js"></script>
+</body>
+</html>
